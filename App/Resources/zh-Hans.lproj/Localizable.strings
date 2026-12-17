@@ -129,6 +129,7 @@
 "system_speech_language_mandarin" = "普通话";
 "system_speech_language_english" = "英语";
 "system_speech_language_cantonese" = "粤语";
+"system_speech_language_finnish" = "芬兰语";
 "system_speech_unsupported" = "此设备不支持该语言的设备端识别";
 "system_speech_not_installed" = "系统语音模型尚未下载";
 "system_speech_download" = "下载系统模型";

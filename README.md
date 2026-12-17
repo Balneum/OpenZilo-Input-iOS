@@ -44,6 +44,7 @@ Requires an [OpenZilo ring](https://openzilo.com/buy) and an iPhone running **iO
 ## Recognition and privacy
 
 - **100% on-device dictation** via sherpa-onnx (or optional Apple `SpeechAnalyzer` on iOS 26+) — no audio is uploaded and no audio or transcript history is stored.
+- This fork adds Finnish to the iOS 26+ system recognizer's language choices. In **Dictation → Recognition**, select **System → Finnish** and download the system model if offered. iOS checks model availability on the device; the app reports when that device does not support the locale.
 - **Private fields protected** — audio is only decoded while the keyboard is active in an eligible text field; password and sensitive fields are disabled.
 - The optional **Translator** tab only sends audio to Doubao ASR if you explicitly configure an API key and open that tab.
 

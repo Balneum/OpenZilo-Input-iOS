@@ -129,6 +129,7 @@
 "system_speech_language_mandarin" = "Mandarin";
 "system_speech_language_english" = "English";
 "system_speech_language_cantonese" = "Cantonese";
+"system_speech_language_finnish" = "Finnish";
 "system_speech_unsupported" = "This device has no on-device recognition for this language";
 "system_speech_not_installed" = "System speech model not downloaded";
 "system_speech_download" = "Download system model";

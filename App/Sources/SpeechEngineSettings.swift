@@ -21,6 +21,7 @@ enum SystemSpeechLanguage: String, CaseIterable, Identifiable {
     case mandarin = "zh-CN"
     case english = "en-US"
     case cantonese = "yue-CN"
+    case finnish = "fi-FI"
 
     var id: String { rawValue }
     var titleKey: String {
@@ -28,6 +29,7 @@ enum SystemSpeechLanguage: String, CaseIterable, Identifiable {
         case .mandarin: return "system_speech_language_mandarin"
         case .english: return "system_speech_language_english"
         case .cantonese: return "system_speech_language_cantonese"
+        case .finnish: return "system_speech_language_finnish"
         }
     }
 }
